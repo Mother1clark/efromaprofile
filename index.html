@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Efroma STORE ✨ | Fe Hyacinth Amor</title>
+  <!-- Google Fonts: Fredoka & Quicksand for soft, rounded kawaii stationery aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'cursive', 'sans-serif'],
+            sans: ['Quicksand', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FFF9F5',
+            blush: '#FFE8EE',
+            roseSoft: '#FFCAD8',
+            rosePop: '#F46B92',
+            roseDeep: '#D84B75',
+            cocoa: '#6E473B',
+            cocoaLight: '#9C6F61',
+            peachPastel: '#FFE4D6',
+            mintPastel: '#E3F6EE',
+            lavenderPastel: '#F1E8FF',
+          },
+          boxShadow: {
+            kawaii: '0 10px 25px -5px rgba(244, 107, 146, 0.22), 0 4px 10px -2px rgba(110, 71, 59, 0.08)',
+            kawaiiHover: '0 18px 35px -6px rgba(244, 107, 146, 0.35), 0 8px 16px -4px rgba(110, 71, 59, 0.12)',
+            sticker: '0 6px 0 #F7B7C8',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base Stationery Aesthetic & Soft Striped Paper Background */
+    body {
+      background-color: #FFF9F5;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(255, 202, 216, 0.38) 0%, transparent 40%),
+        radial-gradient(circle at 85% 75%, rgba(255, 228, 214, 0.5) 0%, transparent 45%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(255, 232, 238, 0.35),
+          rgba(255, 232, 238, 0.35) 18px,
+          rgba(255, 249, 245, 0.55) 18px,
+          rgba(255, 249, 245, 0.55) 36px
+        );
+      color: #6E473B;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF2F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #F7A8BE;
+      border-radius: 9999px;
+      border: 2px solid #FFF2F5;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F46B92;
+    }
+
+    /* Floating Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(244, 107, 146, 0.45); }
+      50% { box-shadow: 0 0 0 12px rgba(244, 107, 146, 0); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .animate-float-gentle {
+      animation: floatGentle 3.5s ease-in-out infinite;
+    }
+    .animate-wiggle {
+      animation: wiggle 2.8s ease-in-out infinite;
+    }
+    .animate-pulse-glow {
+      animation: pulseGlow 2.4s infinite;
+    }
+
+    /* Scroll Reveal Classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px) scale(0.97);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Cute Polaroid Sticker Frame */
+    .polaroid-frame {
+      background: #FFFFFF;
+      border: 3px solid #FFD6E2;
+      border-radius: 28px;
+      box-shadow: 0 14px 30px rgba(244, 107, 146, 0.22), 0 6px 0 #FFD1DF;
+    }
+
+    /* Dashed Notebook Card Border */
+    .notebook-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 2.5px dashed #F8BBD0;
+      border-radius: 28px;
+    }
+
+    /* Custom Cursor Ring (Desktop Pointer Devices) */
+    @media (hover: hover) and (pointer: fine) {
+      #custom-cursor-ring {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 34px;
+        height: 34px;
+        border: 2.5px solid #F46B92;
+        background-color: rgba(255, 202, 216, 0.2);
+        border-radius: 9999px;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition: width 0.22s ease, height 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+      }
+      #custom-cursor-ring.hovered {
+        width: 52px;
+        height: 52px;
+        background-color: rgba(244, 107, 146, 0.16);
+        border-color: #D84B75;
+      }
+    }
+    @media (hover: none), (pointer: coarse) {
+      #custom-cursor-ring {
+        display: none !important;
+      }
+    }
+
+    /* Sparkle Particle */
+    .cursor-sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+      user-select: none;
+      animation: sparkleFade 0.85s ease-out forwards;
+    }
+    @keyframes sparkleFade {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.6) rotate(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, calc(-50% - 26px)) scale(1.25) rotate(35deg);
+      }
+    }
+
+    /* Floating Background Canvas */
+    #bg-particles-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Sticky Navbar Frosted Pastel Glass & Scroll State */
+    #sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      transition: padding 0.3s ease, background-color 0.3s ease;
+    }
+    #sticky-nav {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: box-shadow 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+    }
+    #sticky-header.scrolled #sticky-nav {
+      background: rgba(255, 249, 245, 0.94);
+      border-color: #F46B92;
+      box-shadow: 0 12px 30px -6px rgba(244, 107, 146, 0.3), 0 4px 12px -2px rgba(110, 71, 59, 0.1);
+    }
+
+    /* Continuous Top Highlight Marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-roseSoft selection:text-cocoa">
+
+  <!-- Interactive Animated Pastel Floating Background -->
+  <canvas id="bg-particles-canvas"></canvas>
+
+  <!-- Custom Kawaii Cursor Ring -->
+  <div id="custom-cursor-ring"></div>
+
+  <!-- Sticky Top Cute Ribbon Navigation Bar -->
+  <header id="sticky-header" class="pt-3 pb-2 px-4 sm:px-6">
+    <nav id="sticky-nav" class="max-w-5xl mx-auto border-2 border-roseSoft rounded-full px-4 sm:px-6 py-2.5 shadow-kawaii flex items-center justify-between gap-2 sm:gap-3">
+      <a href="#top" class="flex items-center gap-2.5 group interactive-target shrink-0">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-tr from-rosePop to-pink-400 text-white flex items-center justify-center shadow-sm group-hover:rotate-12 transition-transform">
+          <i class="fa-solid fa-bag-shopping text-sm"></i>
+        </span>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-lg sm:text-xl text-rosePop tracking-wide">Efroma</span>
+          <span class="font-display font-bold text-lg sm:text-xl text-cocoa">STORE</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Tablet Section Jump Links -->
+      <div class="hidden md:flex items-center gap-5 lg:gap-6 text-sm font-bold text-cocoa">
+        <a href="#about" class="hover:text-rosePop transition-colors interactive-target">About Me</a>
+        <a href="#hot-deals" class="hover:text-rosePop transition-colors interactive-target">Hot Deals</a>
+        <a href="#catalog" class="hover:text-rosePop transition-colors interactive-target">Catalog</a>
+        <a href="#why-us" class="hover:text-rosePop transition-colors interactive-target">Why Efroma?</a>
+        <a href="#connect" class="hover:text-rosePop transition-colors interactive-target">Socials</a>
+      </div>
+
+      <!-- Mobile Quick-Jump Pill Links + Primary CTA -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <a href="#about" class="md:hidden interactive-target text-xs font-bold text-cocoa hover:text-rosePop px-2.5 py-1.5 rounded-full bg-blush/70 transition-colors">
+          About
+        </a>
+        <a href="#connect" class="md:hidden interactive-target text-xs font-bold text-cocoa hover:text-rosePop px-2.5 py-1.5 rounded-full bg-blush/70 transition-colors">
+          Socials
+        </a>
+        <a href="#catalog" class="interactive-target inline-flex items-center gap-1.5 bg-rosePop hover:bg-roseDeep text-white font-display font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2 rounded-full shadow-sticker active:translate-y-0.5 transition-all shrink-0">
+          <span>Catalog</span>
+          <i class="fa-solid fa-sparkles"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Continuous Top Hot Deals Highlight Marquee -->
+  <section id="hot-deals" aria-label="Hot Deals Highlights" class="relative z-20 mt-2 px-4 sm:px-6 scroll-mt-24">
+    <div class="max-w-5xl mx-auto bg-white/90 backdrop-blur-md border-2 border-roseSoft rounded-full py-2 px-3 shadow-sm flex items-center gap-3 overflow-hidden">
+      <span class="shrink-0 bg-gradient-to-r from-rosePop to-pink-500 text-white font-display font-bold text-xs px-3.5 py-1 rounded-full shadow-sm flex items-center gap-1.5">
+        <span>🔥</span>
+        <span>HOT DEALS</span>
+      </span>
+      <div class="marquee-wrapper overflow-hidden flex-1">
+        <div id="hot-deals-marquee" class="marquee-track items-center gap-4">
+          <!-- Populated dynamically from highlighted PRODUCTS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main id="top" class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-20 space-y-16 scroll-mt-24">
+
+    <!-- HERO / PROFILE SECTION -->
+    <section id="about" class="reveal notebook-card p-6 sm:p-10 shadow-kawaii relative overflow-hidden scroll-mt-24">
+      <!-- Decorative Corner Stickers -->
+      <span class="hidden sm:inline-flex items-center justify-center w-11 h-11 rounded-full bg-blush border-2 border-roseSoft text-xl absolute top-5 right-6 animate-wiggle select-none">
+        🌸
+      </span>
+      <span class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full bg-peachPastel border-2 border-orange-200 text-lg absolute bottom-5 right-8 animate-float-gentle select-none">
+        🎀
+      </span>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <!-- Profile Polaroid Photo Card -->
+        <div class="md:col-span-5 flex flex-col items-center">
+          <div class="polaroid-frame p-3.5 pb-5 w-full max-w-[295px] animate-float-slow relative">
+            <!-- Cute Washi Tape Top Strip -->
+            <div class="w-24 h-5 bg-roseSoft/80 rounded-full mx-auto -mt-6 mb-3 border border-white shadow-sm"></div>
+
+            <div class="relative rounded-2xl overflow-hidden bg-blush aspect-[4/5] border-2 border-roseSoft">
+              <img
+                src="profile.jpg"
+                alt="Fe Hyacinth Amor — Founder of Efroma STORE"
+                onerror="this.src='https://placehold.co/480x600/FFE8EE/6E473B?text=Fe+Hyacinth+Amor'"
+                class="w-full h-full object-cover object-top"
+              />
+              <!-- Cute Floating Heart Badge -->
+              <span class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-sm border border-roseSoft text-rosePop text-xs font-display font-bold px-3 py-1 rounded-full shadow-sm">
+                ✨ Owner &amp; Seller
+              </span>
+            </div>
+
+            <!-- Polaroid Caption -->
+            <div class="pt-3.5 text-center space-y-0.5">
+              <p class="font-display font-bold text-lg text-cocoa">Fe Hyacinth Amor</p>
+              <p class="text-xs font-bold text-rosePop tracking-wide">Founder • Efroma STORE 💕</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio, Roles & Social Links -->
+        <div class="md:col-span-7 space-y-5 text-center md:text-left">
+          <div class="inline-flex items-center gap-2 bg-blush border border-roseSoft text-roseDeep font-display font-semibold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-sm">
+            <span>🌷</span>
+            <span>Hello &amp; Welcome to My Digital Shop!</span>
+          </div>
+
+          <div class="space-y-1.5">
+            <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.65rem] text-cocoa leading-tight">
+              Hi, I’m <span class="text-rosePop">Fe Hyacinth Amor</span>!
+            </h1>
+            <p class="font-display font-semibold text-sm sm:text-base text-cocoaLight flex flex-wrap items-center justify-center md:justify-start gap-2">
+              <span class="bg-peachPastel/80 text-cocoa px-3 py-1 rounded-full text-xs sm:text-sm">💻 Digital Seller</span>
+              <span class="bg-mintPastel/80 text-cocoa px-3 py-1 rounded-full text-xs sm:text-sm">🛍️ Online Seller</span>
+              <span class="bg-lavenderPastel/80 text-cocoa px-3 py-1 rounded-full text-xs sm:text-sm">✨ Affiliate &amp; More</span>
+            </p>
+          </div>
+
+          <p class="text-sm sm:text-base text-cocoa/90 leading-relaxed bg-cream/90 border border-roseSoft/70 rounded-2xl p-4 shadow-inner">
+            Welcome to <strong class="text-rosePop font-bold">Efroma STORE</strong>! Your go-to shop for affordable digital tools, creative apps, subscriptions, and everyday essentials! Whether you are a student, freelancer, content creator, or small business owner, I’m here to help you unlock premium tools at budget-friendly prices with friendly support &amp; lifetime warranty perks. 💕
+          </p>
+
+          <!-- Social Links Pills -->
+          <div id="connect" class="pt-1 scroll-mt-28">
+            <p class="text-xs font-bold uppercase tracking-wider text-cocoaLight mb-3 flex items-center justify-center md:justify-start gap-1.5">
+              <i class="fa-solid fa-heart text-rosePop"></i>
+              <span>Connect &amp; Message Me Directly:</span>
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+              <!-- FB Main -->
+              <a
+                href="https://www.facebook.com/fe.hyacinth"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="interactive-target inline-flex items-center gap-2 bg-[#1877F2]/10 hover:bg-[#1877F2] text-[#1877F2] hover:text-white border-2 border-[#1877F2]/30 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-1 shadow-sm"
+              >
+                <i class="fa-brands fa-facebook text-base"></i>
+                <span>FB Main</span>
+              </a>
+
+              <!-- FB Page: Efroma 2020 -->
+              <a
+                href="https://www.facebook.com/efroma.2020"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="interactive-target inline-flex items-center gap-2 bg-rosePop/10 hover:bg-rosePop text-roseDeep hover:text-white border-2 border-roseSoft font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-1 shadow-sm"
+              >
+                <i class="fa-brands fa-facebook-messenger text-base"></i>
+                <span>Efroma 2020</span>
+              </a>
+
+              <!-- FB Page: Efroma STORE -->
+              <a
+                href="https://www.facebook.com/efroma.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="interactive-target inline-flex items-center gap-2 bg-rosePop hover:bg-roseDeep text-white border-2 border-rosePop font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-1 shadow-sticker"
+              >
+                <i class="fa-solid fa-store text-sm"></i>
+                <span>Efroma STORE Page</span>
+              </a>
+
+              <!-- Instagram -->
+              <a
+                href="https://www.instagram.com/efroma_store"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="interactive-target inline-flex items-center gap-2 bg-gradient-to-r from-pink-500/10 to-amber-500/10 hover:from-pink-500 hover:to-amber-500 text-pink-600 hover:text-white border-2 border-pink-300 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-1 shadow-sm"
+              >
+                <i class="fa-brands fa-instagram text-base"></i>
+                <span>Instagram</span>
+              </a>
+
+              <!-- TikTok -->
+              <a
+                href="https://www.tiktok.com/@efroma.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="interactive-target inline-flex items-center gap-2 bg-cocoa/10 hover:bg-cocoa text-cocoa hover:text-white border-2 border-cocoa/25 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-1 shadow-sm"
+              >
+                <i class="fa-brands fa-tiktok text-sm"></i>
+                <span>TikTok</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS CATALOG SECTION -->
+    <section id="catalog" class="space-y-8 scroll-mt-24">
+      <!-- Section Header & Category Filter Pills -->
+      <div class="reveal text-center space-y-3">
+        <span class="inline-flex items-center gap-1.5 bg-white border-2 border-roseSoft text-rosePop font-display font-semibold text-xs sm:text-sm px-4 py-1 rounded-full shadow-sm">
+          <span>🛍️</span>
+          <span>Efroma Digital Catalog</span>
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl text-cocoa">
+          Cute &amp; Affordable <span class="text-rosePop">Digital Deals</span>
+        </h2>
+        <p class="text-sm sm:text-base text-cocoaLight max-w-xl mx-auto">
+          Tap any product card to view full inclusions, freebies, and send a quick inquiry! ✨
+        </p>
+
+        <!-- Category Filter Tabs -->
+        <div id="category-tabs" class="pt-3 flex flex-wrap items-center justify-center gap-2.5">
+          <button
+            data-category="all"
+            class="category-btn active interactive-target px-5 py-2 rounded-full font-display font-semibold text-sm transition-all bg-rosePop text-white shadow-sticker"
+          >
+            ✨ All Products
+          </button>
+          <button
+            data-category="design-ai"
+            class="category-btn interactive-target px-5 py-2 rounded-full font-display font-semibold text-sm transition-all bg-white text-cocoa border-2 border-roseSoft hover:bg-blush"
+          >
+            🎨 Design &amp; AI
+          </button>
+          <button
+            data-category="office-productivity"
+            class="category-btn interactive-target px-5 py-2 rounded-full font-display font-semibold text-sm transition-all bg-white text-cocoa border-2 border-roseSoft hover:bg-blush"
+          >
+            💼 Office &amp; Productivity
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid (Populated cleanly from const PRODUCTS) -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-7">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+    </section>
+
+    <!-- TRUST & PERKS STRIP -->
+    <section id="why-us" class="reveal notebook-card p-6 sm:p-8 shadow-kawaii scroll-mt-24">
+      <div class="text-center mb-6">
+        <h3 class="font-display font-bold text-xl sm:text-2xl text-cocoa">
+          Why Shop at <span class="text-rosePop">Efroma STORE</span>? 💖
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-blush/70 border-2 border-roseSoft rounded-2xl p-5 text-center space-y-2 hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-white shadow-sm flex items-center justify-center text-2xl">
+            🛡️
+          </div>
+          <h4 class="font-display font-bold text-cocoa text-base">Legit &amp; Tested</h4>
+          <p class="text-xs sm:text-sm text-cocoaLight leading-relaxed">
+            Safe, tested digital products &amp; installation support you can trust.
+          </p>
+        </div>
+
+        <div class="bg-peachPastel/70 border-2 border-orange-200 rounded-2xl p-5 text-center space-y-2 hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-white shadow-sm flex items-center justify-center text-2xl">
+            🎁
+          </div>
+          <h4 class="font-display font-bold text-cocoa text-base">Loaded With Freebies</h4>
+          <p class="text-xs sm:text-sm text-cocoaLight leading-relaxed">
+            Enjoy bonus resources, templates, e-books, and lifetime warranty perks!
+          </p>
+        </div>
+
+        <div class="bg-mintPastel/70 border-2 border-emerald-200 rounded-2xl p-5 text-center space-y-2 hover:-translate-y-1 transition-transform">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-white shadow-sm flex items-center justify-center text-2xl">
+            💌
+          </div>
+          <h4 class="font-display font-bold text-cocoa text-base">Friendly Assistance</h4>
+          <p class="text-xs sm:text-sm text-cocoaLight leading-relaxed">
+            Fast replies and step-by-step guidance via Facebook, Instagram &amp; TikTok.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cute Footer -->
+  <footer class="relative z-10 bg-white/90 border-t-2 border-roseSoft py-8 px-4 text-center">
+    <div class="max-w-4xl mx-auto space-y-3">
+      <p class="font-display font-bold text-lg text-cocoa">
+        🌸 Efroma <span class="text-rosePop">STORE</span> 🌸
+      </p>
+      <p class="text-xs sm:text-sm text-cocoaLight">
+        Curated with love by <strong class="text-cocoa">Fe Hyacinth Amor</strong> • Affordable • Legit • Trusted
+      </p>
+      <div class="flex items-center justify-center gap-4 pt-1 text-rosePop text-lg">
+        <a href="https://www.facebook.com/efroma.store" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="interactive-target hover:scale-125 transition-transform">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/efroma_store" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="interactive-target hover:scale-125 transition-transform">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@efroma.store" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="interactive-target hover:scale-125 transition-transform">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+      </div>
+      <p class="text-[11px] text-cocoaLight/80 pt-2">
+        © 2026 Efroma STORE. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Cute Heart Button -->
+  <button
+    id="back-to-top"
+    aria-label="Back to top"
+    class="interactive-target fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-rosePop hover:bg-roseDeep text-white shadow-kawaii flex items-center justify-center text-lg opacity-0 pointer-events-none translate-y-4 transition-all duration-300"
+  >
+    <i class="fa-solid fa-heart"></i>
+  </button>
+
+  <!-- Product Quick-View & Inquiry Modal -->
+  <div
+    id="product-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-cocoa/45 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div
+      id="modal-card"
+      class="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-white border-4 border-roseSoft rounded-3xl shadow-2xl p-5 sm:p-7 transform scale-95 opacity-0 transition-all duration-250"
+    >
+      <!-- Close Button -->
+      <button
+        id="close-modal-btn"
+        aria-label="Close modal"
+        class="interactive-target sticky top-0 float-right z-20 w-9 h-9 rounded-full bg-blush hover:bg-rosePop text-roseDeep hover:text-white flex items-center justify-center font-bold transition-colors shadow-sm"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="modal-body" class="clear-both">
+        <!-- Populated dynamically when a product card is clicked -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification (Replaces alert() cleanly) -->
+  <div
+    id="toast-box"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-cocoa text-white text-xs sm:text-sm font-semibold px-5 py-3 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2"
+  >
+    <span>✨</span>
+    <span id="toast-message">Copied!</span>
+  </div>
+
+  <script>
+    /* ============================================================================
+       1. PRODUCT CATALOG DATA (EDIT OR ADD NEW PRODUCTS DIRECTLY HERE!)
+       ----------------------------------------------------------------------------
+       How to add a new product:
+       Copy one of the objects { ... } below, paste it inside the PRODUCTS array,
+       and update id, name, category ('design-ai' or 'office-productivity'),
+       highlighted (true/false for top marquee), badge, price, priceNote, image,
+       description, and perks.
+    ============================================================================ */
+    const PRODUCTS = [
+      {
+        id: 'canva-pro',
+        name: 'Canva Pro (Premium Access)',
+        category: 'design-ai',
+        highlighted: true,
+        badge: '🔥 Best Seller',
+        price: '₱49 only',
+        priceNote: 'Affordable Premium Access',
+        image: 'canva.jpg',
+        fallbackText: 'Canva+Pro+P49',
+        description: 'Unlock all Canva Pro design features with lifetime warranty and bonus digital resources!',
+        perks: [
+          'Lifetime Warranty included',
+          'Accessible on phone, tablet, and laptop',
+          'No watermark on exports',
+          'Access to premium templates, images & Magic Resize tools',
+          'Includes bonus digital resources'
+        ]
+      },
+      {
+        id: 'chatgpt-plus',
+        name: 'ChatGPT Plus (Shared Account)',
+        category: 'design-ai',
+        highlighted: true,
+        badge: '🤖 AI Favorite',
+        price: 'Starts at ₱120/mo',
+        priceNote: '1 Device: ₱120 • 2 Devices: ₱190',
+        image: 'chatgpt.jpg',
+        fallbackText: 'ChatGPT+Plus+P120',
+        description: 'Boost your study, work, and content creation with full ChatGPT Plus features at a student-friendly price.',
+        perks: [
+          '1 Device Plan: ₱120 / month (Perfect for personal use)',
+          '2 Devices Plan: ₱190 / month (Great for multi-device use)',
+          'Shared access with all premium AI features unlocked',
+          'Fast & reliable account delivery'
+        ]
+      },
+      {
+        id: 'ms-office-2016',
+        name: 'Microsoft Office Professional Plus 2016',
+        category: 'office-productivity',
+        highlighted: true,
+        badge: '💼 Lifetime License',
+        price: 'Starts at ₱180',
+        priceNote: 'One-Time Payment • Permanent Activation',
+        image: 'ms.png',
+        fallbackText: 'MS+Office+2016+P180',
+        description: 'Complete Microsoft Office suite with permanent activation, access-first guarantee, and loaded freebies!',
+        perks: [
+          'One-time payment & permanent activation',
+          'Access first before payment guarantee',
+          'Includes Word, Excel, PowerPoint, OneNote, Outlook & Publisher',
+          'FREEBIES: Canva Pro, Google Drive, Movies, Ebooks, Games & Apps',
+          'Lifetime Warranty & 100% Customer Satisfaction'
+        ]
+      },
+      {
+        id: 'adobe-2022-bundle',
+        name: 'Adobe 2022 App Setup Assistance',
+        category: 'office-productivity',
+        highlighted: true,
+        badge: '🎬 Windows Bundle',
+        price: 'Affordable Bundle',
+        priceNote: 'Windows Only (Acrobat Not Included)',
+        image: 'adobe.jpg',
+        fallbackText: 'Adobe+2022+Bundle',
+        description: 'Complete Adobe 2022 creative suite for Windows with easy, guided installation assistance & bonus freebies.',
+        perks: [
+          'Includes Photoshop, Premiere Pro, After Effects, Illustrator & InDesign',
+          'Also includes Audition, Animate, Bridge, Media Encoder & Lightroom Classic',
+          'Safe, tested files with step-by-step installation assistance',
+          'FREEBIES: Premium Templates, Movies Collection, E-Books, Games & Google Drive Resources'
+        ]
+      }
+    ];
+
+    /* ============================================================================
+       2. RENDER TOP HOT DEALS MARQUEE & PRODUCT CARDS
+    ============================================================================ */
+    const marqueeContainer = document.getElementById('hot-deals-marquee');
+    const productsGrid = document.getElementById('products-grid');
+    const categoryButtons = document.querySelectorAll('.category-btn');
+
+    function renderHotDealsMarquee() {
+      if (!marqueeContainer) return;
+      const featured = PRODUCTS.filter(p => p.highlighted);
+      if (!featured.length) return;
+
+      const buildItem = (item) => `
+        <button
+          onclick="openProductModal('${item.id}')"
+          class="interactive-target inline-flex items-center gap-2 bg-blush/80 hover:bg-roseSoft/80 border border-roseSoft rounded-full px-3.5 py-1 text-xs font-bold text-cocoa transition-colors shrink-0"
+        >
+          <span>${item.badge.split(' ')[0]}</span>
+          <span>${item.name}</span>
+          <span class="bg-white text-rosePop px-2 py-0.5 rounded-full font-display font-bold">${item.price}</span>
+        </button>
+      `;
+
+      const singlePass = featured.map(buildItem).join('<span class="text-roseSoft">✦</span>');
+      marqueeContainer.innerHTML = `${singlePass}<span class="text-roseSoft">✦</span>${singlePass}<span class="text-roseSoft">✦</span>`;
+    }
+
+    function renderProducts(filterCategory = 'all') {
+      const filtered = filterCategory === 'all'
+        ? PRODUCTS
+        : PRODUCTS.filter(item => item.category === filterCategory);
+
+      productsGrid.innerHTML = filtered.map((product, index) => `
+        <article
+          onclick="openProductModal('${product.id}')"
+          style="transition-delay: ${index * 70}ms"
+          class="product-card reveal visible interactive-target group cursor-pointer bg-white/95 border-2 border-roseSoft hover:border-rosePop rounded-3xl overflow-hidden shadow-kawaii hover:shadow-kawaiiHover transition-all duration-300 hover:-translate-y-2 flex flex-col"
+        >
+          <!-- Product Image Container -->
+          <div class="relative overflow-hidden bg-blush aspect-[4/3]">
+            <img
+              src="${product.image}"
+              alt="${product.name}"
+              onerror="this.src='https://placehold.co/600x450/FFE8EE/6E473B?text=${product.fallbackText}'"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+            />
+            <!-- Top-left Cute Pill Badge -->
+            <span class="absolute top-3 left-3 bg-white/95 backdrop-blur-sm border border-roseSoft text-cocoa font-display font-semibold text-xs px-3 py-1 rounded-full shadow-sm">
+              ${product.badge}
+            </span>
+            <!-- Top-right Price Tag -->
+            <span class="absolute top-3 right-3 bg-rosePop text-white font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-full shadow-md">
+              ${product.price}
+            </span>
+          </div>
+
+          <!-- Product Info Body -->
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <p class="text-xs font-bold text-rosePop tracking-wide uppercase">
+                ${product.priceNote}
+              </p>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-cocoa group-hover:text-rosePop transition-colors">
+                ${product.name}
+              </h3>
+              <p class="text-xs sm:text-sm text-cocoaLight line-clamp-2 leading-relaxed">
+                ${product.description}
+              </p>
+
+              <!-- Preview Top 2 Perks -->
+              <ul class="pt-2 space-y-1.5">
+                ${product.perks.slice(0, 2).map(perk => `
+                  <li class="flex items-start gap-2 text-xs font-semibold text-cocoa/90">
+                    <span class="text-rosePop mt-0.5">✔</span>
+                    <span>${perk}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+
+            <!-- Card Footer CTA -->
+            <div class="pt-3 border-t border-dashed border-roseSoft flex items-center justify-between">
+              <span class="text-xs font-bold text-cocoaLight group-hover:text-rosePop transition-colors">
+                Tap for full details &amp; freebies ✨
+              </span>
+              <span class="inline-flex items-center gap-1.5 bg-blush group-hover:bg-rosePop text-roseDeep group-hover:text-white font-display font-semibold text-xs px-3.5 py-2 rounded-full transition-colors">
+                <span>View Deal</span>
+                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      attachCursorHoverTargets();
+    }
+
+    categoryButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        categoryButtons.forEach(b => {
+          b.classList.remove('active', 'bg-rosePop', 'text-white', 'shadow-sticker');
+          b.classList.add('bg-white', 'text-cocoa', 'border-2', 'border-roseSoft');
+        });
+        btn.classList.add('active', 'bg-rosePop', 'text-white', 'shadow-sticker');
+        btn.classList.remove('bg-white', 'text-cocoa', 'border-2', 'border-roseSoft');
+
+        renderProducts(btn.dataset.category);
+      });
+    });
+
+    /* ============================================================================
+       3. PRODUCT QUICK-VIEW & DIRECT ORDER INQUIRY MODAL
+    ============================================================================ */
+    const productModal = document.getElementById('product-modal');
+    const modalCard = document.getElementById('modal-card');
+    const modalBody = document.getElementById('modal-body');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+
+    function openProductModal(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const inquiryText = `Hi Efroma STORE! 🌸 I would like to inquire about "${product.name}" (${product.price}).`;
+
+      modalBody.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+          <div class="md:col-span-5 rounded-2xl overflow-hidden border-2 border-roseSoft bg-blush shadow-sm">
+            <img
+              src="${product.image}"
+              alt="${product.name}"
+              onerror="this.src='https://placehold.co/500x600/FFE8EE/6E473B?text=${product.fallbackText}'"
+              class="w-full h-auto object-contain"
+            />
+          </div>
+
+          <div class="md:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="bg-blush text-roseDeep font-display font-semibold text-xs px-3 py-1 rounded-full">
+                ${product.badge}
+              </span>
+              <span class="bg-rosePop text-white font-display font-bold text-sm px-3.5 py-1 rounded-full">
+                ${product.price}
+              </span>
+            </div>
+
+            <div>
+              <h3 class="font-display font-bold text-2xl text-cocoa leading-snug">
+                ${product.name}
+              </h3>
+              <p class="text-xs font-bold text-cocoaLight mt-0.5">${product.priceNote}</p>
+            </div>
+
+            <p class="text-sm text-cocoa/90 leading-relaxed">
+              ${product.description}
+            </p>
+
+            <div class="bg-cream border border-roseSoft rounded-2xl p-4 space-y-2">
+              <p class="font-display font-bold text-sm text-cocoa flex items-center gap-1.5">
+                <span>🎀</span>
+                <span>What’s Included:</span>
+              </p>
+              <ul class="space-y-1.5">
+                ${product.perks.map(perk => `
+                  <li class="flex items-start gap-2 text-xs sm:text-sm font-semibold text-cocoa/90">
+                    <span class="text-rosePop font-bold">✔</span>
+                    <span>${perk}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+
+            <!-- Copy Inquiry Note Helper -->
+            <div class="bg-blush/60 border border-dashed border-rosePop/50 rounded-2xl p-3 flex items-center justify-between gap-2">
+              <p class="text-xs text-cocoa truncate" id="inquiry-preview-text">${inquiryText}</p>
+              <button
+                onclick="copyInquiryMessage('${inquiryText.replace(/'/g, "\\'")}')"
+                class="interactive-target shrink-0 bg-white hover:bg-rosePop text-roseDeep hover:text-white border border-roseSoft text-xs font-bold px-3 py-1.5 rounded-full transition-colors"
+              >
+                <i class="fa-regular fa-copy mr-1"></i>Copy Note
+              </button>
+            </div>
+
+            <!-- Direct Order CTA Buttons -->
+            <div class="pt-1 space-y-2.5">
+              <p class="text-xs font-bold text-center text-cocoaLight">
+                Message to Order Now 💖:
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <a
+                  href="https://www.facebook.com/efroma.store"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="interactive-target flex items-center justify-center gap-2 bg-[#1877F2] hover:bg-[#1464cc] text-white font-display font-semibold text-sm py-3 px-4 rounded-full shadow-md transition-transform hover:-translate-y-0.5"
+                >
+                  <i class="fa-brands fa-facebook-messenger"></i>
+                  <span>Order on Facebook</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/efroma_store"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="interactive-target flex items-center justify-center gap-2 bg-gradient-to-r from-rosePop to-pink-500 hover:opacity-95 text-white font-display font-semibold text-sm py-3 px-4 rounded-full shadow-md transition-transform hover:-translate-y-0.5"
+                >
+                  <i class="fa-brands fa-instagram"></i>
+                  <span>Order on Instagram</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      productModal.classList.remove('hidden');
+      productModal.classList.add('flex');
+      requestAnimationFrame(() => {
+        modalCard.classList.remove('scale-95', 'opacity-0');
+        modalCard.classList.add('scale-100', 'opacity-100');
+      });
+      attachCursorHoverTargets();
+    }
+
+    function closeProductModal() {
+      modalCard.classList.add('scale-95', 'opacity-0');
+      modalCard.classList.remove('scale-100', 'opacity-100');
+      setTimeout(() => {
+        productModal.classList.add('hidden');
+        productModal.classList.remove('flex');
+      }, 200);
+    }
+
+    closeModalBtn.addEventListener('click', closeProductModal);
+    productModal.addEventListener('click', (e) => {
+      if (e.target === productModal) closeProductModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !productModal.classList.contains('hidden')) {
+        closeProductModal();
+      }
+    });
+
+    /* Safe Clipboard Copy + Toast Notification */
+    function copyInquiryMessage(text) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Inquiry message copied! Ready to paste in chat 💌');
+      } catch (err) {
+        showToast('Ready to message Efroma STORE! 🌸');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(msg) {
+      const toastBox = document.getElementById('toast-box');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toastBox.classList.remove('opacity-0', 'translate-y-2');
+      toastBox.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toastBox.classList.add('opacity-0', 'translate-y-2');
+        toastBox.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    /* ============================================================================
+       4. INTERACTIVE SPARKLE / HEART CURSOR TRAIL & EXPANDING RING
+    ============================================================================ */
+    const cursorRing = document.getElementById('custom-cursor-ring');
+    const sparkleIcons = ['✨', '💖', '🌸', '🎀', '⭐'];
+    let lastSparkleTime = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      if (cursorRing) {
+        cursorRing.style.left = `${e.clientX}px`;
+        cursorRing.style.top = `${e.clientY}px`;
+      }
+
+      const now = Date.now();
+      if (now - lastSparkleTime > 75) {
+        lastSparkleTime = now;
+        spawnSparkle(e.clientX, e.clientY);
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      for (let i = 0; i < 4; i++) {
+        const offsetX = (Math.random() - 0.5) * 34;
+        const offsetY = (Math.random() - 0.5) * 34;
+        spawnSparkle(e.clientX + offsetX, e.clientY + offsetY);
+      }
+    });
+
+    function spawnSparkle(x, y) {
+      const sparkle = document.createElement('span');
+      sparkle.className = 'cursor-sparkle';
+      sparkle.textContent = sparkleIcons[Math.floor(Math.random() * sparkleIcons.length)];
+      sparkle.style.left = `${x}px`;
+      sparkle.style.top = `${y}px`;
+      sparkle.style.fontSize = `${11 + Math.random() * 7}px`;
+      document.body.appendChild(sparkle);
+      setTimeout(() => sparkle.remove(), 850);
+    }
+
+    function attachCursorHoverTargets() {
+      if (!cursorRing) return;
+      document.querySelectorAll('a, button, .interactive-target').forEach(el => {
+        el.addEventListener('mouseenter', () => cursorRing.classList.add('hovered'));
+        el.addEventListener('mouseleave', () => cursorRing.classList.remove('hovered'));
+      });
+    }
+
+    /* ============================================================================
+       5. SCROLL REVEAL ANIMATIONS & BACK-TO-TOP BUTTON
+    ============================================================================ */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    const stickyHeader = document.getElementById('sticky-header');
+    const backToTopBtn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (stickyHeader) {
+        if (window.scrollY > 24) {
+          stickyHeader.classList.add('scrolled');
+        } else {
+          stickyHeader.classList.remove('scrolled');
+        }
+      }
+
+      if (window.scrollY > 320) {
+        backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+        backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    /* ============================================================================
+       6. ANIMATED PASTEL FLOATING BACKGROUND (HEARTS, STARS & CLOUDS)
+    ============================================================================ */
+    const canvas = document.getElementById('bg-particles-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function initParticles() {
+      particles = [];
+      const count = Math.min(26, Math.floor(window.innerWidth / 45));
+      const shapes = ['heart', 'star', 'bubble'];
+      const colors = ['rgba(244, 107, 146, 0.22)', 'rgba(255, 183, 197, 0.35)', 'rgba(255, 214, 186, 0.4)'];
+
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          size: 8 + Math.random() * 12,
+          speedY: 0.25 + Math.random() * 0.45,
+          swaySpeed: 0.008 + Math.random() * 0.012,
+          swayOffset: Math.random() * Math.PI * 2,
+          shape: shapes[i % shapes.length],
+          color: colors[i % colors.length]
+        });
+      }
+    }
+
+    function drawHeart(x, y, size, color) {
+      ctx.save();
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      const topCurveHeight = size * 0.3;
+      ctx.moveTo(x, y + topCurveHeight);
+      ctx.bezierCurveTo(x, y, x - size / 2, y, x - size / 2, y + topCurveHeight);
+      ctx.bezierCurveTo(x - size / 2, y + (size + topCurveHeight) / 2, x, y + (size + topCurveHeight) / 1.4, x, y + size);
+      ctx.bezierCurveTo(x, y + (size + topCurveHeight) / 1.4, x + size / 2, y + (size + topCurveHeight) / 2, x + size / 2, y + topCurveHeight);
+      ctx.bezierCurveTo(x + size / 2, y, x, y, x, y + topCurveHeight);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawStar(x, y, radius, color) {
+      ctx.save();
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      for (let i = 0; i < 5; i++) {
+        ctx.lineTo(
+          Math.cos(((18 + i * 72) * Math.PI) / 180) * radius + x,
+          -Math.sin(((18 + i * 72) * Math.PI) / 180) * radius + y
+        );
+        ctx.lineTo(
+          Math.cos(((54 + i * 72) * Math.PI) / 180) * (radius * 0.45) + x,
+          -Math.sin(((54 + i * 72) * Math.PI) / 180) * (radius * 0.45) + y
+        );
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      particles.forEach(p => {
+        p.y -= p.speedY;
+        p.swayOffset += p.swaySpeed;
+        const drawX = p.x + Math.sin(p.swayOffset) * 18;
+
+        if (p.y < -30) {
+          p.y = canvas.height + 30;
+          p.x = Math.random() * canvas.width;
+        }
+
+        if (p.shape === 'heart') {
+          drawHeart(drawX, p.y, p.size, p.color);
+        } else if (p.shape === 'star') {
+          drawStar(drawX, p.y, p.size * 0.65, p.color);
+        } else {
+          ctx.beginPath();
+          ctx.arc(drawX, p.y, p.size * 0.55, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+        }
+      });
+
+      requestAnimationFrame(animateParticles);
+    }
+
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      initParticles();
+    });
+
+    window.onload = function () {
+      resizeCanvas();
+      initParticles();
+      animateParticles();
+      renderHotDealsMarquee();
+      renderProducts('all');
+      attachCursorHoverTargets();
+    };
+  </script>
+</body>
+</html>
